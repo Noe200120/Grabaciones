@@ -2,13 +2,13 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.example.grabaciones">
 
-    <!-- Permiso obligatorio -->
+
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
 
-    <!-- Permisos para reproducir archivos locales -->
+
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
 
-    <!-- Necesarios para trabajar con archivos (no dañan nada) -->
+
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
         android:maxSdkVersion="28"/>

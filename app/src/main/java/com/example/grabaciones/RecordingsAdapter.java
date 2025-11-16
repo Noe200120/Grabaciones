@@ -46,14 +46,14 @@ public class RecordingsAdapter extends RecyclerView.Adapter<RecordingsAdapter.Vi
         holder.tvFecha.setText(rec.getDate());
         holder.tvDuracion.setText(formatDuration(rec.getDuration()));
 
-        // Reproducir
+
         holder.btnPlay.setOnClickListener(v -> playRecording(rec));
 
-        // -------- ELIMINAR (CORREGIDO PARA QUE NO CRASHEE) -------
+
         holder.btnDelete.setOnClickListener(v -> {
             dbHelper.deleteRecording(rec.getId());
 
-            // Recargar desde BD
+
             recordings.clear();
             recordings.addAll(dbHelper.getAllRecordings());
 
@@ -104,7 +104,7 @@ public class RecordingsAdapter extends RecyclerView.Adapter<RecordingsAdapter.Vi
                 if (currentPlaying == rec) return;
             }
 
-            // Guardar BLOB en archivo temporal
+
             File temp = new File(context.getCacheDir(), "play_temp.m4a");
             FileOutputStream fos = new FileOutputStream(temp);
             fos.write(rec.getData());
